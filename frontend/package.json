@@ -1,0 +1,13 @@
+{
+  "name": "seo-generator-frontend",
+  "version": "1.0.0",
+  "description": "SEO Generator frontend",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

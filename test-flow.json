@@ -3,8 +3,8 @@
     {
       "id": "chatPromptTemplate_0",
       "position": {
-        "x": 636.390609853011,
-        "y": 65.70476813036262
+        "x": 590.7922808814346,
+        "y": 68.55466369108615
       },
       "type": "customNode",
       "data": {
@@ -77,8 +77,8 @@
         "inputAnchors": [],
         "inputs": {
           "systemMessagePrompt": "You are SEO specialist",
-          "humanMessagePrompt": "Generate SEO content for a product. Return JSON with exactly these fields: title, description, metaDescription, h1,bullets.\nProduct name: {productName}\nCategory: {category}\nKeywords: {keywords}",
-          "promptValues": "{}",
+          "humanMessagePrompt": "Generate SEO content for a product. Return JSON with exactly these fields: title, description, metaDescription, h1,bullets.\n{input}",
+          "promptValues": "{\"productName\":\"N/A\",\"category\":\"N/A\",\"keywords\":\"N/A\"}",
           "messageHistory": "messageHistoryCode",
           "messageHistoryCode": ""
         },
@@ -98,8 +98,8 @@
       "height": 748,
       "selected": false,
       "positionAbsolute": {
-        "x": 636.390609853011,
-        "y": 65.70476813036262
+        "x": 590.7922808814346,
+        "y": 68.55466369108615
       },
       "dragging": false
     },

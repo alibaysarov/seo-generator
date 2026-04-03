@@ -13,9 +13,11 @@ class SeoController {
     //   const result = await generatorService.generate(dto);
       res.status(HttpStatus.OK).json(result);
     } catch (err) {
+      console.error(err);
       if (err instanceof HttpError) {
         next(err);
       } else {
+        
         next(new HttpError(HttpStatus.INTERNAL_ERROR, 'Failed to generate SEO content'));
       }
     }

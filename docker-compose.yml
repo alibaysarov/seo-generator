@@ -158,10 +158,16 @@ services:
         build:
             context: .
             dockerfile: Dockerfile
+            target: dev
         restart: always
         environment:
             - APP_PORT=${APP_PORT}
             - OPENAI_API_KEY=${OPENAI_API_KEY}
+            - FLOWISE_URL=http://flowise:${PORT:-3000}
+            - FLOWISE_CHATFLOW_ID=${FLOWISE_CHATFLOW_ID}
+        volumes:
+            - .:/app
+            - node_modules:/app/node_modules
         # No ports exposed — accessible only through nginx
         depends_on:
             flowise:
@@ -196,3 +202,6 @@ services:
 networks:
     internal:
         driver: bridge
+
+volumes:
+    node_modules:
